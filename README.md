@@ -2,6 +2,11 @@
 
 LinkSphere is a freelance marketplace prototype for a Web Programming course team project. This contribution includes the **Freelancer** and **Client** frontends.
 
+## Live dashboards
+
+- [Freelancer dashboard](https://samiahawlader.github.io/LinkSphere/)
+- [Client dashboard](https://samiahawlader.github.io/LinkSphere/client.html)
+
 ## Run locally
 
 1. Clone the repository or download and extract its ZIP.
