@@ -383,24 +383,6 @@ textarea {
     resize: vertical;
 }
 
-.notice {
-    margin-bottom: 15px;
-    padding: 10px 12px;
-    border-left: 3px solid #6655ce;
-    border-radius: 5px;
-    background-color: #eeebff;
-    color: #3e317d;
-    font-size: 14px;
-}
-
-.result {
-    display: none;
-}
-
-.result:target {
-    display: block;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;

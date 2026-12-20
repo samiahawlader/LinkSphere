@@ -54,9 +54,7 @@
 
                 <div class="card">
                     <h2>Update progress or deliver work</h2>
-                    <p class="notice result" id="progress-status" role="status">Saving progress is currently unavailable.</p>
-                    <p class="notice result" id="delivery-status" role="status">Submitting deliveries is currently unavailable.</p>
-                    <form action="delivery.html#progress-status" method="get">
+                    <form id="delivery-form" action="delivery.html#delivery-form" method="get">
                         <div class="formRow">
                         <div class="field">
                             <label for="workProject">Project</label>
@@ -77,7 +75,7 @@
                     <input id="deliveryFiles" type="file" multiple>
                         <div class="actions">
                             <button type="submit">Update progress</button>
-                            <button class="secondary" type="submit" formaction="delivery.html#delivery-status">Submit delivery</button>
+                            <button class="secondary" type="submit" formaction="delivery.html#delivery-form">Submit delivery</button>
                         </div>
                     </form>
                 </div>
