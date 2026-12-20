@@ -1,6 +1,6 @@
-# LinkSphere
+# WorkSphere
 
-LinkSphere is a freelance marketplace prototype for a Web Programming course team project. This contribution includes the **Freelancer** and **Client** frontends.
+WorkSphere is a freelance marketplace prototype for a Web Programming course team project. This contribution includes the **Freelancer** and **Client** frontends.
 
 ## Live dashboards
 
