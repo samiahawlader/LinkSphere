@@ -26,7 +26,7 @@
         <div class="main">
             <header class="topbar">
                 <span class="muted">Freelancer workspace / My work</span>
-                <span class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</span>
+                <span class="account"><span class="avatar" aria-hidden="true">SH</span> Samia Hawlader</span>
             </header>
             <main class="content">
                 <div class="mainHeader">
@@ -48,16 +48,15 @@
                     <div class="card">
                         <div class="info"><h2>Website audit</h2><span class="pill green">Delivered</span></div>
                         <p>Delivery submitted at 100%. The client is reviewing the contrast, spacing and mobile-layout findings.</p>
-                        <a href="review.html">See sample client review</a>
+                        <a href="review.html">View delivery details</a>
                     </div>
                 </div>
 
                 <div class="card">
                     <h2>Update progress or deliver work</h2>
-                    <p class="notice">Demo. Use 100% for a completed delivery. Selected files are for preview only.</p>
-                    <p class="notice result" id="progress-preview" role="status">Progress update validated for this demo.</p>
-                    <p class="notice result" id="delivery-preview" role="status">Delivery form validated for this demo.</p>
-                    <form action="delivery.html#progress-preview" method="get">
+                    <p class="notice result" id="progress-status" role="status">Saving progress is currently unavailable.</p>
+                    <p class="notice result" id="delivery-status" role="status">Submitting deliveries is currently unavailable.</p>
+                    <form action="delivery.html#progress-status" method="get">
                         <div class="formRow">
                         <div class="field">
                             <label for="workProject">Project</label>
@@ -77,13 +76,13 @@
                         <label for="deliveryFiles">Delivery files (optional)</label>
                     <input id="deliveryFiles" type="file" multiple>
                         <div class="actions">
-                            <button type="submit">Preview progress update</button>
-                            <button class="secondary" type="submit" formaction="delivery.html#delivery-preview">Preview delivery</button>
+                            <button type="submit">Update progress</button>
+                            <button class="secondary" type="submit" formaction="delivery.html#delivery-status">Submit delivery</button>
                         </div>
                     </form>
                 </div>
 
-                <footer>LinkSphere · Course prototype with sample data</footer>
+                <footer>LinkSphere</footer>
             </main>
         </div>
     </div>

@@ -31,7 +31,7 @@
                 <div class="mainHeader">
                     <div>
                         <h1>Review work</h1>
-                        <p>Read the delivered work, preview approval and leave a rating.</p>
+                        <p>Review deliveries, approve work and leave feedback.</p>
                     </div>
 
                 </div>
@@ -40,11 +40,11 @@
                     <div class="card wide">
                         <div id="website-audit">
                             <div class="info"><h2>Website audit</h2><span class="pill">Ready for review</span></div>
-                            <p class="muted">Nadia Rahman · Delivered 17 December 2026</p>
+                            <p class="muted">Samia Hawlader · Delivered 17 December 2026</p>
                             <label for="projectProgress">Delivery progress · 100%</label>
                         <progress class="bar" id="projectProgress" max="100" value="100">100%</progress>
                             <details class="item">
-                                <summary>Read sample audit report</summary>
+                                <summary>Read audit report</summary>
                                 <ul>
                                     <li>Increase the contrast of the text on the contact button.</li>
                                     <li>Allow the pricing cards to wrap at narrow screen widths.</li>
@@ -52,8 +52,8 @@
                                 </ul>
                             </details>
                             <div class="item">
-                                <p class="notice result" id="approval-preview" role="status">Approval previewed. The sample $180 payment remains pending in the demo wallet.</p>
-                                <a class="button" href="#approval-preview">Preview approval</a>
+                                <p class="notice result" id="approval-status" role="status">Approving deliveries is currently unavailable.</p>
+                                <a class="button" href="#approval-status">Approve work</a>
                             </div>
                         </div>
                     </div>
@@ -61,17 +61,16 @@
                         <div id="progress">
                             <div class="info"><h2>Brand identity for Lumen Studio</h2><span class="pill amber">In progress</span></div>
                             <p><strong>70% complete</strong> · Due 24 December 2026</p>
-                            <p>The logo concepts are approved. Nadia is assembling the brand guide.</p>
-                            <a class="button secondary" href="messages.html">Message Nadia</a>
+                            <p>The logo concepts are approved. Samia is assembling the brand guide.</p>
+                            <a class="button secondary" href="messages.html">Message Samia</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
                     <h2>Review and rate the Website audit</h2>
-                    <p class="notice">Preview the review form with a star rating and written feedback.</p>
-                    <p class="notice result" id="review-preview" role="status">Rating and written review validated for this demo.</p>
-                    <form action="review.html#review-preview" method="get">
+                    <p class="notice result" id="review-status" role="status">Posting reviews is currently unavailable.</p>
+                    <form action="review.html#review-status" method="get">
                         <label for="rating">Star rating</label>
                         <select id="rating" required>
                             <option value="">Choose an option</option>
@@ -83,11 +82,11 @@
                         </select>
                         <label for="reviewText">Written review</label>
                         <textarea id="reviewText" rows="4" placeholder="Describe the quality of the work and your experience." required></textarea>
-                        <button type="submit">Preview review</button>
+                        <button type="submit">Post review</button>
                     </form>
                 </div>
 
-                <footer>LinkSphere · Course prototype with sample data</footer>
+                <footer>LinkSphere</footer>
             </main>
         </div>
     </div>
