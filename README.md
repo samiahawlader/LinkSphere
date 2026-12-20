@@ -4,8 +4,8 @@ WorkSphere is a freelance marketplace prototype for a Web Programming course tea
 
 ## Live dashboards
 
-- [Freelancer dashboard](https://samiahawlader.github.io/LinkSphere/)
-- [Client dashboard](https://samiahawlader.github.io/LinkSphere/client.html)
+- [Freelancer dashboard](https://samiahawlader.github.io/WorkSphere/)
+- [Client dashboard](https://samiahawlader.github.io/WorkSphere/client.html)
 
 ## Run locally
 
