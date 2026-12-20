@@ -498,6 +498,93 @@ footer {
     border-color: #378466;
 }
 
+/* Native radio buttons provide keyboard selection and form validation. */
+.starRating {
+    min-width: 0;
+    margin: 4px 0 14px;
+    padding: 0;
+    border: 0;
+}
+
+.starRating legend {
+    padding: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.starOptions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    margin-top: 4px;
+}
+
+.starChoice {
+    position: relative;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    place-items: center;
+    border-radius: 7px;
+    color: #526079;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.starChoice input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.starChoice:has(input:focus-visible) {
+    outline: 2px solid #6655ce;
+    outline-offset: 2px;
+}
+
+.starChoice:has(input:checked),
+.starChoice:has(~ .starChoice input:checked),
+.starChoice:hover,
+.starChoice:has(~ .starChoice:hover) {
+    color: #8b500d;
+    background-color: #fff1d7;
+}
+
+.shortlist {
+    margin-top: 16px;
+}
+
+.shortlist .shortlistEntry,
+.shortlistApproved {
+    display: none;
+}
+
+.proposalChoices:has(#shortlist-arif:checked) #shortlisted-arif,
+.proposalChoices:has(#shortlist-tasnim:checked) #shortlisted-tasnim {
+    display: flex;
+}
+
+.proposalChoices:has(.proposalCard input[type="checkbox"]:checked) .shortlistEmpty,
+.proposalChoices:has(#approve-arif:checked) #shortlisted-arif .shortlistApprove,
+.proposalChoices:has(#approve-tasnim:checked) #shortlisted-tasnim .shortlistApprove {
+    display: none;
+}
+
+.proposalChoices:has(#approve-arif:checked) #shortlisted-arif .shortlistApproved,
+.proposalChoices:has(#approve-tasnim:checked) #shortlisted-tasnim .shortlistApproved {
+    display: inline-block;
+}
+
+.shortlistApprove {
+    margin: 0;
+}
+
 @media (max-width: 760px) {
     .container {
         flex-direction: column;

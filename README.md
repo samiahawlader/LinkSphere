@@ -32,9 +32,9 @@ The frontend uses plain HTML and CSS. It runs offline without a build step or se
 | --- | --- |
 | [Dashboard](client.html) | Project status, incoming proposals, and deliveries to review |
 | [Post a project](post-project.html) | Project briefs, budget estimates, and quote requests |
-| [Proposals](proposals.html) | Compare quotes, shortlist candidates by name, and select one proposal to approve |
+| [Proposals](proposals.html) | Compare quotes, approve a proposal directly, or collect candidates in the shortlist and approve one there |
 | [Messages](messages.html) | Freelancer conversation and message form |
-| [Review work](review.html) | Rate the freelancer and leave feedback when approving a delivery or progress update |
+| [Review work](review.html) | Choose a star rating and leave feedback when approving a delivery or progress update |
 
 ## Frontend scope
 

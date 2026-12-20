@@ -54,15 +54,31 @@
                             </details>
                             <form class="item" action="review.html#audit-approved" method="get">
                                 <h3>Rate Samia Hawlader</h3>
-                                <label for="audit-rating">Star rating</label>
-                                <select id="audit-rating" required>
-                                    <option value="">Choose a rating</option>
-                                        <option value="5">5 stars</option>
-                                        <option value="4">4 stars</option>
-                                        <option value="3">3 stars</option>
-                                        <option value="2">2 stars</option>
-                                        <option value="1">1 star</option>
-                                </select>
+                                <fieldset class="starRating">
+                                    <legend>Star rating</legend>
+                                    <div class="starOptions">
+                                        <label class="starChoice" title="1 star">
+                                            <input type="radio" name="rating" value="1" aria-label="1 star" required>
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="2 stars">
+                                            <input type="radio" name="rating" value="2" aria-label="2 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="3 stars">
+                                            <input type="radio" name="rating" value="3" aria-label="3 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="4 stars">
+                                            <input type="radio" name="rating" value="4" aria-label="4 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="5 stars">
+                                            <input type="radio" name="rating" value="5" aria-label="5 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                    </div>
+                                </fieldset>
                                 <label for="audit-feedback">Written feedback</label>
                                 <textarea id="audit-feedback" rows="3" placeholder="How did Samia do on this delivery?" required></textarea>
                                 <button type="submit">Approve delivery and rate</button>
@@ -80,15 +96,31 @@
                             <a class="button secondary" href="messages.html">Message Samia</a>
                             <form class="item" action="review.html#progress-approved" method="get">
                                 <h3>Rate Samia Hawlader</h3>
-                                <label for="progress-rating">Star rating</label>
-                                <select id="progress-rating" required>
-                                    <option value="">Choose a rating</option>
-                                        <option value="5">5 stars</option>
-                                        <option value="4">4 stars</option>
-                                        <option value="3">3 stars</option>
-                                        <option value="2">2 stars</option>
-                                        <option value="1">1 star</option>
-                                </select>
+                                <fieldset class="starRating">
+                                    <legend>Star rating</legend>
+                                    <div class="starOptions">
+                                        <label class="starChoice" title="1 star">
+                                            <input type="radio" name="rating" value="1" aria-label="1 star" required>
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="2 stars">
+                                            <input type="radio" name="rating" value="2" aria-label="2 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="3 stars">
+                                            <input type="radio" name="rating" value="3" aria-label="3 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="4 stars">
+                                            <input type="radio" name="rating" value="4" aria-label="4 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                        <label class="starChoice" title="5 stars">
+                                            <input type="radio" name="rating" value="5" aria-label="5 stars">
+                                            <span aria-hidden="true">★</span>
+                                        </label>
+                                    </div>
+                                </fieldset>
                                 <label for="progress-feedback">Written feedback</label>
                                 <textarea id="progress-feedback" rows="3" placeholder="How did Samia do on this update?" required></textarea>
                                 <button type="submit">Approve update and rate</button>

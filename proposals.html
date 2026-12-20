@@ -40,7 +40,7 @@
                     <legend>Portfolio website proposals</legend>
                     <p class="muted">Shortlist any candidates you want to compare. Approve one proposal for this project.</p>
                     <div class="rowDiv">
-                        <div class="card proposalCard">
+                        <div class="card proposalCard" id="proposal-arif">
                             <div class="info">
                                 <h2>Arif Hasan</h2>
                                 <span class="pill proposalNew">New</span>
@@ -55,16 +55,16 @@
                             </details>
                             <div class="actions item">
                                 <div class="proposalOption">
-                                    <input type="radio" id="approve-arif" name="approved-proposal">
-                                    <label for="approve-arif">Approve Arif</label>
+                                    <input type="radio" id="approve-arif" name="approved-proposal" aria-label="Approve Arif Hasan">
+                                    <label for="approve-arif">Approve</label>
                                 </div>
                                 <div class="proposalOption">
-                                    <input type="checkbox" id="shortlist-arif">
-                                    <label for="shortlist-arif">Shortlist Arif</label>
+                                    <input type="checkbox" id="shortlist-arif" aria-label="Shortlist Arif Hasan">
+                                    <label for="shortlist-arif">Shortlist</label>
                                 </div>
                             </div>
                         </div>
-                        <div class="card proposalCard">
+                        <div class="card proposalCard" id="proposal-tasnim">
                             <div class="info">
                                 <h2>Tasnim Ahmed</h2>
                                 <span class="pill proposalNew">New</span>
@@ -79,12 +79,12 @@
                             </details>
                             <div class="actions item">
                                 <div class="proposalOption">
-                                    <input type="radio" id="approve-tasnim" name="approved-proposal">
-                                    <label for="approve-tasnim">Approve Tasnim</label>
+                                    <input type="radio" id="approve-tasnim" name="approved-proposal" aria-label="Approve Tasnim Ahmed">
+                                    <label for="approve-tasnim">Approve</label>
                                 </div>
                                 <div class="proposalOption">
-                                    <input type="checkbox" id="shortlist-tasnim">
-                                    <label for="shortlist-tasnim">Shortlist Tasnim</label>
+                                    <input type="checkbox" id="shortlist-tasnim" aria-label="Shortlist Tasnim Ahmed">
+                                    <label for="shortlist-tasnim">Shortlist</label>
                                 </div>
                             </div>
                         </div>
@@ -93,6 +93,27 @@
                         <input type="radio" id="no-approval" name="approved-proposal" checked>
                         <label for="no-approval">No proposal approved</label>
                     </div>
+
+                    <section class="card shortlist" aria-labelledby="shortlist-heading">
+                        <h2 id="shortlist-heading">Shortlisted proposals</h2>
+                        <p class="muted shortlistEmpty">Shortlisted candidates will appear here.</p>
+                            <div class="shortlistEntry item info" id="shortlisted-arif">
+                                <div>
+                                    <a href="#proposal-arif"><strong>Arif Hasan</strong></a>
+                                    <p class="muted">$280 · 7 days</p>
+                                </div>
+                                <label class="button secondary shortlistApprove" for="approve-arif">Approve</label>
+                                <span class="pill green shortlistApproved">Approved</span>
+                            </div>
+                            <div class="shortlistEntry item info" id="shortlisted-tasnim">
+                                <div>
+                                    <a href="#proposal-tasnim"><strong>Tasnim Ahmed</strong></a>
+                                    <p class="muted">$320 · 10 days</p>
+                                </div>
+                                <label class="button secondary shortlistApprove" for="approve-tasnim">Approve</label>
+                                <span class="pill green shortlistApproved">Approved</span>
+                            </div>
+                    </section>
                 </fieldset>
 
                 <div class="card">
