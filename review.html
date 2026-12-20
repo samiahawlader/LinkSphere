@@ -39,8 +39,18 @@
                 <div class="rowDiv">
                     <div class="card">
                         <div class="workReview" id="website-audit">
-                            <p class="pill green reviewConfirmation" id="audit-approved" role="status">Delivery approved for Samia Hawlader</p>
-                            <div class="info"><h2>Website audit</h2><span class="pill waitingReview">Ready for review</span></div>
+                            <div class="info">
+                                <h2>Website audit</h2>
+                                <span class="pill waitingReview">Ready for review</span>
+                                <div class="reviewConfirmation" role="status">
+                                    <span class="pill green">Approved</span>
+                                    <span data-rating="1" role="img" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+                                    <span data-rating="2" role="img" aria-label="2 out of 5 stars">★★☆☆☆</span>
+                                    <span data-rating="3" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                                    <span data-rating="4" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                                    <span data-rating="5" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                                </div>
+                            </div>
                             <p class="muted">Samia Hawlader · Delivered 17 December 2026</p>
                             <label for="projectProgress">Delivery progress · 100%</label>
                             <progress class="bar" id="projectProgress" max="100" value="100">100%</progress>
@@ -54,7 +64,7 @@
                             </details>
                             <details class="item workReviewForm" name="work-review">
                                 <summary>Review delivery and rate Samia</summary>
-                                <form action="review.html#audit-approved" method="get">
+                                <form class="approvalForm">
                                     <h3>Rate Samia Hawlader</h3>
                                     <fieldset class="starRating">
                                         <legend>Star rating</legend>
@@ -83,15 +93,29 @@
                                     </fieldset>
                                     <label for="audit-feedback">Written feedback</label>
                                     <textarea id="audit-feedback" rows="3" placeholder="How did Samia do on this delivery?" required></textarea>
-                                    <button type="submit">Approve delivery</button>
+                                    <button class="reviewValidation" type="submit">Approve delivery</button>
+                                    <label class="button approvalControl">
+                                        <input type="checkbox" aria-label="Approve delivery">
+                                        Approve delivery
+                                    </label>
                                 </form>
                             </details>
                         </div>
                     </div>
                     <div class="card">
                         <div class="workReview" id="progress">
-                            <p class="pill green reviewConfirmation" id="progress-approved" role="status">Progress update approved for Samia Hawlader</p>
-                            <div class="info"><h2>Brand identity for Lumen Studio</h2><span class="pill amber">In progress</span></div>
+                            <div class="info">
+                                <h2>Brand identity for Lumen Studio</h2>
+                                <span class="pill amber">In progress</span>
+                                <div class="reviewConfirmation" role="status">
+                                    <span class="pill green">Approved</span>
+                                    <span data-rating="1" role="img" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+                                    <span data-rating="2" role="img" aria-label="2 out of 5 stars">★★☆☆☆</span>
+                                    <span data-rating="3" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                                    <span data-rating="4" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                                    <span data-rating="5" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                                </div>
+                            </div>
                             <p class="muted">Samia Hawlader · Due 24 December 2026</p>
                             <label for="brand-progress">Project progress · 70%</label>
                             <progress class="bar" id="brand-progress" max="100" value="70">70%</progress>
@@ -99,7 +123,7 @@
                             <a class="button secondary" href="messages.html">Message Samia</a>
                             <details class="item workReviewForm" name="work-review">
                                 <summary>Review update and rate Samia</summary>
-                                <form action="review.html#progress-approved" method="get">
+                                <form class="approvalForm">
                                     <h3>Rate Samia Hawlader</h3>
                                     <fieldset class="starRating">
                                         <legend>Star rating</legend>
@@ -128,7 +152,11 @@
                                     </fieldset>
                                     <label for="progress-feedback">Written feedback</label>
                                     <textarea id="progress-feedback" rows="3" placeholder="How did Samia do on this update?" required></textarea>
-                                    <button type="submit">Approve update</button>
+                                    <button class="reviewValidation" type="submit">Approve update</button>
+                                    <label class="button approvalControl">
+                                        <input type="checkbox" aria-label="Approve update">
+                                        Approve update
+                                    </label>
                                 </form>
                             </details>
                         </div>

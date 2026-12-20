@@ -479,19 +479,16 @@ footer {
     cursor: pointer;
 }
 
-.proposalShortlisted, .proposalApproved, .reviewConfirmation {
+.proposalShortlisted, .proposalApproved {
     display: none;
 }
 
-.proposalCard:has(input:checked) .proposalNew,
-.workReview:has(.reviewConfirmation:target) .waitingReview,
-.workReview:has(.reviewConfirmation:target) .workReviewForm {
+.proposalCard:has(input:checked) .proposalNew {
     display: none;
 }
 
 .proposalCard:has(input[type="checkbox"]:checked) .proposalShortlisted,
-.proposalCard:has(input[type="radio"]:checked) .proposalApproved,
-.reviewConfirmation:target {
+.proposalCard:has(input[type="radio"]:checked) .proposalApproved {
     display: inline-block;
 }
 
@@ -534,7 +531,8 @@ footer {
     cursor: pointer;
 }
 
-.starChoice input {
+.starChoice input,
+.approvalControl input {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -544,7 +542,8 @@ footer {
     cursor: pointer;
 }
 
-.starChoice:has(input:focus-visible) {
+.starChoice:has(input:focus-visible),
+.approvalControl:has(input:focus-visible) {
     outline: 2px solid #6655ce;
     outline-offset: 2px;
 }
@@ -555,6 +554,43 @@ footer {
 .starChoice:has(~ .starChoice:hover) {
     color: #8b500d;
     background-color: #fff1d7;
+}
+
+/* Keep the chosen stars in the card when the review is approved. */
+.approvalControl {
+    position: relative;
+    margin: 0;
+}
+
+.approvalControl, .reviewConfirmation, .reviewConfirmation [data-rating],
+.approvalForm:valid .reviewValidation,
+.workReview:has(.approvalControl input:checked) .waitingReview,
+.workReview:has(.approvalControl input:checked) .workReviewForm {
+    display: none;
+}
+
+.approvalForm:valid .approvalControl {
+    display: inline-block;
+}
+
+.workReview:has(.approvalControl input:checked) .reviewConfirmation {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reviewConfirmation [data-rating] {
+    color: #8b500d;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.workReview:has(.starChoice input[value="1"]:checked) [data-rating="1"],
+.workReview:has(.starChoice input[value="2"]:checked) [data-rating="2"],
+.workReview:has(.starChoice input[value="3"]:checked) [data-rating="3"],
+.workReview:has(.starChoice input[value="4"]:checked) [data-rating="4"],
+.workReview:has(.starChoice input[value="5"]:checked) [data-rating="5"] {
+    display: inline-block;
 }
 
 .shortlist {
