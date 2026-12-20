@@ -32,10 +32,10 @@ The frontend uses plain HTML and CSS. It runs offline without a build step or se
 | --- | --- |
 | [Dashboard](client.html) | Project status, incoming proposals, and deliveries to review |
 | [Post a project](post-project.html) | Project briefs, budget estimates, and quote requests |
-| [Proposals](proposals.html) | Review proposals, compare quotes, and shortlist candidates |
+| [Proposals](proposals.html) | Compare quotes, shortlist candidates by name, and select one proposal to approve |
 | [Messages](messages.html) | Freelancer conversation and message form |
-| [Review work](review.html) | Delivery details, approval controls, written feedback, and star ratings |
+| [Review work](review.html) | Rate the freelancer and leave feedback when approving a delivery or progress update |
 
 ## Frontend scope
 
-[style.css](style.css) provides the shared layout and responsive styling. The site uses preset content and browser form validation. Saving changes, uploading files, sending messages, and processing payments require a backend.
+[style.css](style.css) provides the shared layout and responsive styling. The site uses preset content and browser form validation. Proposal selections and work approvals are shown on the current page. Saving changes, uploading files, sending messages, and processing payments require a backend.
