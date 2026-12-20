@@ -484,7 +484,8 @@ footer {
 }
 
 .proposalCard:has(input:checked) .proposalNew,
-.workReview:has(.reviewConfirmation:target) .waitingReview {
+.workReview:has(.reviewConfirmation:target) .waitingReview,
+.workReview:has(.reviewConfirmation:target) .workReviewForm {
     display: none;
 }
 
