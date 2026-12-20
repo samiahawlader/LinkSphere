@@ -1,0 +1,493 @@
+/* Main layout and sidebar, following the Lab 4 dashboard structure */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #17213b;
+    background-color: #f4f6fc;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 238px;
+    flex-shrink: 0;
+    background-color: #151e3d;
+    color: #d9def3;
+    padding: 25px 17px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 8px 24px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo, .avatar, .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    font-weight: bold;
+}
+
+.logo {
+    color: white;
+    background-color: #6255dc;
+}
+
+.role {
+    margin: 0 9px 10px;
+    color: #abb4d6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #d9def3;
+    border-left: 3px solid transparent;
+    border-radius: 7px;
+    padding: 10px 11px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.menu a span {
+    width: 18px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.menu a:hover, .menu .selected {
+    background-color: #2b355f;
+    color: white;
+}
+
+.menu .selected {
+    border-left-color: #a59aff;
+}
+
+.switch {
+    display: block;
+    margin-top: 26px;
+    padding: 11px;
+    border: 1px solid #4a5273;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.switch:hover {
+    background-color: #2b355f;
+}
+
+.main {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.topbar {
+    padding: 15px 32px;
+    background-color: white;
+    border-bottom: 1px solid #e4e7f1;
+}
+
+.topbar, .mainHeader, .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.avatar, .icon {
+    background-color: #ebe8ff;
+    color: #4835b2;
+    font-size: 15px;
+}
+
+.content {
+    max-width: 1300px;
+    margin: auto;
+    padding: 24px 32px 34px;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 4px;
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+h3 {
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+.mainHeader {
+    margin-bottom: 19px;
+}
+
+.mainHeader p, .muted {
+    margin-bottom: 0;
+    color: #505c78;
+    font-size: 14px;
+}
+
+/* Dashboard cards and progress */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 26px;
+    margin-bottom: 16px;
+    color: white;
+    background-image: linear-gradient(115deg, #2c2769, #5344c5);
+    border-radius: 13px;
+}
+
+.hero:after {
+    position: absolute;
+    right: -33px;
+    top: -70px;
+    width: 260px;
+    height: 260px;
+    border: 23px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.hero p {
+    max-width: 540px;
+    color: #eeeaff;
+}
+
+.hero .button {
+    background-color: white;
+    color: #38278e;
+}
+
+.rowDiv {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.rowDiv > .card {
+    flex: 1 1 235px;
+    min-width: 0;
+}
+
+.rowDiv > .wide {
+    flex-grow: 2;
+    flex-basis: 370px;
+}
+
+.card {
+    padding: 19px;
+    border: 1px solid #e2e6f2;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.content > .card {
+    margin-bottom: 16px;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.greenIcon {
+    color: #116344;
+    background-color: #e0f5eb;
+}
+
+.blueIcon {
+    color: #22589e;
+    background-color: #e4effe;
+}
+
+.pill {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 16px;
+    color: #4234a3;
+    background-color: #efebff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.green {
+    color: #145c40;
+    background-color: #dff4e9;
+}
+
+.amber {
+    color: #74470b;
+    background-color: #fff1d7;
+}
+
+.bar {
+    width: 100%;
+    height: 9px;
+    margin: 10px 0;
+    accent-color: #5645c9;
+}
+
+.item {
+    border-top: 1px solid #e7e9f2;
+    padding: 13px 0;
+}
+
+.item:last-child {
+    padding-bottom: 0;
+}
+
+/* Links, tables and the native form controls introduced in the labs */
+a {
+    color: #4734aa;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible {
+    outline: 2px solid #775be4;
+    outline-offset: 3px;
+}
+
+.button, button {
+    display: inline-block;
+    padding: 8px 13px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background-color: #4b3ab5;
+    color: white;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover, button:hover {
+    background-color: #39288e;
+    color: white;
+}
+
+.secondary {
+    border-color: #dcd7fa;
+    background-color: #f5f2ff;
+    color: #4432a5;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 12px;
+}
+
+.field {
+    flex: 1 1 210px;
+    min-width: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 13px;
+    padding: 9px 10px;
+    border: 1px solid #bfc6da;
+    border-radius: 7px;
+    background-color: white;
+    color: #17213b;
+    font: inherit;
+}
+
+.formRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.notice {
+    margin-bottom: 15px;
+    padding: 10px 12px;
+    border-left: 3px solid #6655ce;
+    border-radius: 5px;
+    background-color: #eeebff;
+    color: #3e317d;
+    font-size: 14px;
+}
+
+.result {
+    display: none;
+}
+
+.result:target {
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+th, td {
+    padding: 11px 10px;
+    border-bottom: 1px solid #e7e9f2;
+}
+
+th {
+    background-color: #f2f3fa;
+}
+
+.tableBox {
+    overflow-x: auto;
+}
+
+summary {
+    color: #4734aa;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details[open] summary {
+    margin-bottom: 12px;
+}
+
+.message {
+    padding: 10px 13px;
+    margin: 10px 0;
+    max-width: 85%;
+    width: fit-content;
+    border-radius: 9px;
+    background-color: #f0f2f9;
+}
+
+.mine {
+    margin-left: auto;
+    background-color: #eeeaff;
+}
+
+.message p {
+    margin: 4px 0 0;
+}
+
+footer {
+    color: #505c78;
+    font-size: 13px;
+}
+
+@media (max-width: 760px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .navbar {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .header {
+        padding-bottom: 12px;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        padding: 7px 8px;
+    }
+
+    .switch {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .topbar, .content {
+        padding: 15px;
+    }
+}

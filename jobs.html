@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find jobs | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="index.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Freelancer workspace</p>
+            <nav class="menu" aria-label="Freelancer navigation">
+                <a href="index.html"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="profile.html"><span aria-hidden="true">◉</span>My profile</a>
+                <a href="jobs.html" class="selected" aria-current="page"><span aria-hidden="true">▤</span>Find jobs</a>
+                <a href="delivery.html"><span aria-hidden="true">✓</span>My work</a>
+                <a href="freelancer-messages.html"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="wallet.html"><span aria-hidden="true">◈</span>Wallet</a>
+            </nav>
+            <a class="switch" href="client.html">Switch to client <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Freelancer workspace / Find jobs</span>
+                <span class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>Find jobs</h1>
+                        <p>Read project briefs and prepare a proposal.</p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+                    <p class="notice">Demo proposals validate locally before showing a confirmation.</p>
+                    <p class="notice result" id="proposal-preview" role="status">Proposal form validated for this demo.</p>
+                    <h2>Open projects</h2>
+                    <div class="item" id="portfolio">
+                        <div class="info"><h3>Portfolio website</h3><span class="pill green">Open</span></div>
+                        <p class="muted">Samir Karim · $200–$350 · Fixed price</p>
+                        <p>Build a responsive three-page portfolio for a photographer, including a gallery and a contact page.</p>
+                        <details>
+                            <summary>Write a proposal for Portfolio website</summary>
+                            <form action="jobs.html#proposal-preview" method="get">
+                        <div class="formRow">
+                            <div class="field">
+                                <label for="websiteBid">Your quote (USD)</label>
+                                <input id="websiteBid" type="number" min="1" step="0.01" required>
+                            </div>
+                            <div class="field">
+                                <label for="websiteDays">Delivery time (days)</label>
+                                <input id="websiteDays" type="number" min="1" required>
+                            </div>
+                        </div>
+                        <label for="websitePitch">Proposal</label>
+                        <textarea id="websitePitch" rows="4" placeholder="Describe your approach and what the quote includes." required></textarea>
+                        <button type="submit">Preview proposal</button>
+                    </form>
+                        </details>
+                    </div>
+                    <div class="item" id="cafe">
+                        <div class="info"><h3>Café landing page</h3><span class="pill amber">Proposal under review</span></div>
+                        <p class="muted">Mira Chowdhury · $150–$250 · Fixed price</p>
+                        <p>Design a landing page with a menu, opening hours and contact information.</p>
+                        <details><summary>View your sample proposal</summary><p>I can build a mobile-friendly page with a readable menu and location details. My quote is $180 for delivery in five days.</p></details>
+                    </div>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="index.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Freelancer workspace</p>
+            <nav class="menu" aria-label="Freelancer navigation">
+                <a href="index.html" class="selected" aria-current="page"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="profile.html"><span aria-hidden="true">◉</span>My profile</a>
+                <a href="jobs.html"><span aria-hidden="true">▤</span>Find jobs</a>
+                <a href="delivery.html"><span aria-hidden="true">✓</span>My work</a>
+                <a href="freelancer-messages.html"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="wallet.html"><span aria-hidden="true">◈</span>Wallet</a>
+            </nav>
+            <a class="switch" href="client.html">Switch to client <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Freelancer workspace / Dashboard</span>
+                <span class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>Freelancer dashboard</h1>
+                        <p>See your active work, proposals and wallet in one place.</p>
+                    </div>
+                    <a class="button secondary" href="profile.html">Edit profile</a>
+                </div>
+
+                <div class="hero">
+                    <h2>Welcome back, Nadia</h2>
+                    <p>Find your next project or pick up where you left off with your clients.</p>
+                    <a class="button" href="jobs.html">Browse open jobs</a>
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon blueIcon" aria-hidden="true">▤</span>
+                            <div>
+                                <p class="muted">Active contracts</p>
+                                <strong>2</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon " aria-hidden="true">↗</span>
+                            <div>
+                                <p class="muted">Proposals under review</p>
+                                <strong>1</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon greenIcon" aria-hidden="true">◈</span>
+                            <div>
+                                <p class="muted">Demo wallet balance</p>
+                                <strong>$320.00</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card wide">
+                        <div class="info"><h2>Active work</h2><span class="pill amber">In progress</span></div>
+                        <h3>Brand identity for Lumen Studio</h3>
+                        <p class="muted">Samir Karim · Due 24 December 2026</p>
+                        <label for="projectProgress">Project progress · 70%</label>
+                        <progress class="bar" id="projectProgress" max="100" value="70">70%</progress>
+                        <p>Logo concepts are approved. The brand guide is in progress.</p>
+                        <a class="button" href="delivery.html">Open project</a>
+                    </div>
+                    <div class="card">
+                        <h2>Recent activity</h2>
+                        <div class="item"><strong>Website audit</strong><p class="muted">Awaiting client approval</p></div>
+                        <div class="item"><strong>Café landing page</strong><p class="muted">Proposal under review</p></div>
+                        <div class="item"><strong>Social media graphics</strong><p class="muted">Demo payment received · $320.00</p></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="info"><h2>Open jobs</h2><a href="jobs.html">View all jobs</a></div>
+                    <div class="tableBox">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Project</th>
+                                    <th scope="col">Budget</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Portfolio website</td>
+                                    <td>$200–$350</td>
+                                    <td><a href="jobs.html#portfolio">View job</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Café landing page</td>
+                                    <td>$150–$250</td>
+                                    <td><a href="jobs.html#cafe">View job</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

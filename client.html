@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="client.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Client workspace</p>
+            <nav class="menu" aria-label="Client navigation">
+                <a href="client.html" class="selected" aria-current="page"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="post-project.html"><span aria-hidden="true">＋</span>Post a project</a>
+                <a href="proposals.html"><span aria-hidden="true">▤</span>Proposals</a>
+                <a href="messages.html"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="review.html"><span aria-hidden="true">✓</span>Review work</a>
+            </nav>
+            <a class="switch" href="index.html">Switch to freelancer <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Client workspace / Dashboard</span>
+                <span class="account"><span class="avatar" aria-hidden="true">SK</span> Samir Karim</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>Client dashboard</h1>
+                        <p>Manage your projects, proposals and deliveries.</p>
+                    </div>
+
+                </div>
+
+                <div class="hero">
+                    <h2>Welcome back, Samir</h2>
+                    <p>Post your brief, compare quotes and approve completed work.</p>
+                    <a class="button" href="post-project.html">Post a new project</a>
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon blueIcon" aria-hidden="true">▤</span>
+                            <div>
+                                <p class="muted">Active projects</p>
+                                <strong>3</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon " aria-hidden="true">↗</span>
+                            <div>
+                                <p class="muted">New proposals</p>
+                                <strong>2</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="stat">
+                            <span class="icon greenIcon" aria-hidden="true">✓</span>
+                            <div>
+                                <p class="muted">Deliveries to review</p>
+                                <strong>1</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Your projects</h2><div class="tableBox">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Project</th>
+                                    <th scope="col">Status</th>
+                                    <th scope="col">Next step</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Portfolio website</td>
+                                    <td><span class="pill green">Accepting proposals</span></td>
+                                    <td><a href="proposals.html">Review proposals</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Brand identity for Lumen Studio</td>
+                                    <td><span class="pill amber">In progress</span></td>
+                                    <td><a href="review.html#progress">View progress</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Website audit</td>
+                                    <td><span class="pill">Ready for review</span></td>
+                                    <td><a href="review.html#website-audit">Review delivery</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card wide">
+                        <h2>Latest message</h2>
+                        <h3>Nadia Rahman · Brand identity for Lumen Studio</h3>
+                        <p>The logo concepts are approved. I’m working on the brand guide now.</p>
+                        <a class="button secondary" href="messages.html">Open conversation</a>
+                    </div>
+                    <div class="card">
+                        <h2>Pending approval</h2><h3>Website audit</h3><p>Audit findings are ready for review.</p><a class="button" href="review.html#website-audit">Review work</a>
+                    </div>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

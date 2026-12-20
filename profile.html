@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My profile | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="index.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Freelancer workspace</p>
+            <nav class="menu" aria-label="Freelancer navigation">
+                <a href="index.html"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="profile.html" class="selected" aria-current="page"><span aria-hidden="true">◉</span>My profile</a>
+                <a href="jobs.html"><span aria-hidden="true">▤</span>Find jobs</a>
+                <a href="delivery.html"><span aria-hidden="true">✓</span>My work</a>
+                <a href="freelancer-messages.html"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="wallet.html"><span aria-hidden="true">◈</span>Wallet</a>
+            </nav>
+            <a class="switch" href="client.html">Switch to client <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Freelancer workspace / My profile</span>
+                <span class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>My profile</h1>
+                        <p>Create or update the profile clients see.</p>
+                    </div>
+
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card wide">
+                        <h2>Profile details</h2>
+                        <p class="notice">Demo form. Details and selected files stay on this device for the preview.</p>
+                        <p class="notice result" id="profile-preview" role="status">Profile form validated. The sample profile is still shown in this prototype.</p>
+                        <form action="profile.html#profile-preview" method="get">
+                            <div class="formRow">
+                                <div class="field">
+                                    <label for="fullName">Full name</label>
+                                    <input id="fullName" type="text" value="Nadia Rahman" required>
+                                </div>
+                                <div class="field">
+                                    <label for="profession">Professional title</label>
+                                    <input id="profession" type="text" value="Frontend designer" required>
+                                </div>
+                            </div>
+                            <div class="formRow">
+                                <div class="field">
+                                    <label for="email">Email address</label>
+                                    <input id="email" type="email" placeholder="you@example.com" required>
+                                </div>
+                                <div class="field">
+                                    <label for="github">GitHub profile URL</label>
+                                    <input id="github" type="url" placeholder="https://github.com/your-name" pattern="https://github[.]com/.+">
+                                </div>
+                            </div>
+                            <label for="skills">Skills</label>
+                            <input id="skills" type="text" value="HTML, CSS, UI design" required>
+                            <label for="bio">About you</label>
+                            <textarea id="bio" rows="4" required>I design and build accessible websites for small businesses.</textarea>
+                            <label for="profileFiles">Portfolio and supporting documents</label>
+                            <input id="profileFiles" type="file" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.zip">
+                            <button type="submit">Preview profile submission</button>
+                        </form>
+                    </div>
+                    <div class="card">
+                        <h2>Sample public profile</h2>
+                        <div class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</div>
+                        <p class="muted">Frontend designer · Dhaka, Bangladesh</p>
+                        <div class="item"><h3>Skills</h3><span class="pill">HTML</span> <span class="pill">CSS</span> <span class="pill">UI design</span></div>
+                        <div class="item"><h3>Portfolio</h3><p class="muted">Brand identity and responsive websites</p></div>
+                    </div>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

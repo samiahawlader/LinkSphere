@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="client.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Client workspace</p>
+            <nav class="menu" aria-label="Client navigation">
+                <a href="client.html"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="post-project.html"><span aria-hidden="true">＋</span>Post a project</a>
+                <a href="proposals.html"><span aria-hidden="true">▤</span>Proposals</a>
+                <a href="messages.html" class="selected" aria-current="page"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="review.html"><span aria-hidden="true">✓</span>Review work</a>
+            </nav>
+            <a class="switch" href="index.html">Switch to freelancer <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Client workspace / Messages</span>
+                <span class="account"><span class="avatar" aria-hidden="true">SK</span> Samir Karim</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>Messages</h1>
+                        <p>Discuss project details in the sample project conversation.</p>
+                    </div>
+
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card">
+                        <h2>Conversation</h2>
+                        <div class="item"><strong>Nadia Rahman</strong><p class="muted">Brand identity for Lumen Studio</p></div>
+                    </div>
+                    <div class="card wide">
+                        <h2>Brand identity for Lumen Studio</h2>
+                        <div class="message mine"><strong>Samir Karim</strong><p>The second logo concept looks good. Please use it in the brand guide.</p></div>
+                        <div class="message"><strong>Nadia Rahman</strong><p>The logo concepts are approved. I’m working on the brand guide now.</p></div>
+                        <div class="item">
+                            <p class="notice">This is a sample conversation. Sending is simulated.</p>
+                            <p class="notice result" id="message-preview" role="status">Message form validated for this demo.</p>
+                            <form action="messages.html#message-preview" method="get">
+                            <label for="chatMessage">Your message</label>
+                            <textarea id="chatMessage" rows="4" placeholder="Write a message about the project." required></textarea>
+                            <button type="submit">Preview send</button>
+                        </form>
+                        </div>
+                    </div>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

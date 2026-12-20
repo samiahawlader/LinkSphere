@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My work | LinkSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar navigation -->
+        <aside class="navbar">
+            <a class="header" href="index.html"><span class="logo" aria-hidden="true">L</span> LinkSphere</a>
+            <p class="role">Freelancer workspace</p>
+            <nav class="menu" aria-label="Freelancer navigation">
+                <a href="index.html"><span aria-hidden="true">⌂</span>Dashboard</a>
+                <a href="profile.html"><span aria-hidden="true">◉</span>My profile</a>
+                <a href="jobs.html"><span aria-hidden="true">▤</span>Find jobs</a>
+                <a href="delivery.html" class="selected" aria-current="page"><span aria-hidden="true">✓</span>My work</a>
+                <a href="freelancer-messages.html"><span aria-hidden="true">✉</span>Messages</a>
+                <a href="wallet.html"><span aria-hidden="true">◈</span>Wallet</a>
+            </nav>
+            <a class="switch" href="client.html">Switch to client <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <span class="muted">Freelancer workspace / My work</span>
+                <span class="account"><span class="avatar" aria-hidden="true">NR</span> Nadia Rahman</span>
+            </header>
+            <main class="content">
+                <div class="mainHeader">
+                    <div>
+                        <h1>My work</h1>
+                        <p>Track progress and prepare files for delivery.</p>
+                    </div>
+                    <a class="button secondary" href="freelancer-messages.html">Message client</a>
+                </div>
+
+                <div class="rowDiv">
+                    <div class="card wide">
+                        <div class="info"><h2>Brand identity for Lumen Studio</h2><span class="pill amber">In progress</span></div>
+                        <p class="muted">Samir Karim · Due 24 December 2026</p>
+                        <label for="projectProgress">Current progress · 70%</label>
+                        <progress class="bar" id="projectProgress" max="100" value="70">70%</progress>
+                        <div class="item"><h3>Latest update</h3><p>Logo concepts are approved. The brand guide is in progress.</p></div>
+                    </div>
+                    <div class="card">
+                        <div class="info"><h2>Website audit</h2><span class="pill green">Delivered</span></div>
+                        <p>Delivery submitted at 100%. The client is reviewing the contrast, spacing and mobile-layout findings.</p>
+                        <a href="review.html">See sample client review</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Update progress or deliver work</h2>
+                    <p class="notice">Demo. Use 100% for a completed delivery. Selected files are for preview only.</p>
+                    <p class="notice result" id="progress-preview" role="status">Progress update validated for this demo.</p>
+                    <p class="notice result" id="delivery-preview" role="status">Delivery form validated for this demo.</p>
+                    <form action="delivery.html#progress-preview" method="get">
+                        <div class="formRow">
+                        <div class="field">
+                            <label for="workProject">Project</label>
+                            <select id="workProject" required>
+                                <option value="">Choose an option</option>
+                                <option>Brand identity for Lumen Studio</option>
+                                <option>Website audit</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="completion">Completion (%)</label>
+                            <input id="completion" type="number" min="0" max="100" value="70" required>
+                        </div>
+                    </div>
+                        <label for="progressNotes">Progress or delivery notes</label>
+                    <textarea id="progressNotes" rows="4" placeholder="Describe what is finished and what remains." required></textarea>
+                        <label for="deliveryFiles">Delivery files (optional)</label>
+                    <input id="deliveryFiles" type="file" multiple>
+                        <div class="actions">
+                            <button type="submit">Preview progress update</button>
+                            <button class="secondary" type="submit" formaction="delivery.html#delivery-preview">Preview delivery</button>
+                        </div>
+                    </form>
+                </div>
+
+                <footer>LinkSphere · Course prototype with sample data</footer>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
